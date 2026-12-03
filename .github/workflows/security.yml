@@ -1,13 +1,20 @@
-# <target-repo>/.github/workflows/security.yml
 name: security
+
 on:
   pull_request:
+
 permissions:
   contents: read
 
 jobs:
   osv-scan:
     uses: gr1m0h/.github/.github/workflows/osv-scanner.yml@48b87397c62af5d26622bd9cc28e9b4e1a79e5f8 # v1.1.12
+    with:
+      # These repositories may have no manifests supported by OSV.
+      scan-args: |-
+        --allow-no-lockfiles
+        --recursive
+        ./
     permissions:
       contents: read
       security-events: write
@@ -17,7 +24,7 @@ jobs:
       contents: read
       pull-requests: read
   dependency-review:
-    if: github.event_name == 'pull_request'
+    if: github.event.repository.private == false
     uses: gr1m0h/.github/.github/workflows/dependency-review.yml@48b87397c62af5d26622bd9cc28e9b4e1a79e5f8 # v1.1.12
     permissions:
       contents: read
