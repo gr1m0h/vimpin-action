@@ -30,15 +30,15 @@ jobs:
           LUA
 
       # First pin the fixture, then assert each read-only mode passes.
-      - uses: ./
+      - uses: $/
         with:
           mode: run
           paths: fixture/lua/plugins
-      - uses: ./
+      - uses: $/
         with:
           mode: no-api
           paths: fixture/lua/plugins
-      - uses: ./
+      - uses: $/
         with:
           mode: verify-check
           paths: fixture/lua/plugins
