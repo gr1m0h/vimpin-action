@@ -19,6 +19,8 @@ jobs:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Prepare fixture
         run: |
@@ -52,6 +54,8 @@ jobs:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       # Install the actionlint binary via its pinned bootstrap script instead
       # of a floating third-party action (rhysd/actionlint@main), matching the
       # gr1m0h/.github actions-pin-lint reusable workflow.
