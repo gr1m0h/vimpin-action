@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.1.4](https://github.com/gr1m0h/vimpin-action/compare/v0.1.3...v0.1.4) - 2026-12-21
+
+- chore(deps): update cicd-sensor/cicd-sensor-action action to v0.0.42 by @renovate[bot] in https://github.com/gr1m0h/vimpin-action/pull/44
+
 ## [v0.1.3](https://github.com/gr1m0h/vimpin-action/compare/v0.1.2...v0.1.3) - 2026-12-05
 
 - chore: sync shared OSS settings by @gr1m0h-baseline[bot] in https://github.com/gr1m0h/vimpin-action/pull/27
